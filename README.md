@@ -1,8 +1,8 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1120,50:1E3A8A,100:36BCF7&amp;height=200&amp;section=header&amp;text=John%20Kenneth%20Nicko%20Domingo&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Full-Stack%20Developer%20%C2%B7%20DevOps&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn" alt="John Kenneth Nicko Domingo · Full-Stack Developer · DevOps" width="100%" />
+
 <div align="center">
 
-# John Kenneth Nicko Domingo
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+Developer;DevOps;Backend+by+profession%2C+full-stack+by+passion" alt="Full-Stack Developer · DevOps · Backend by profession, full-stack by passion" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Shipping+systems+for+8%2C000%2B+users;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+%C2%B7+VPS+deploys;Backend+by+profession%2C+full-stack+by+passion" alt="Shipping systems for 8,000+ users · Docker, CI/CD, Linux, VPS deploys · Backend by profession, full-stack by passion" />
 
 24 · Philippines · Full Stack Systems Developer at YouCode · **Open to work**
 
@@ -16,7 +16,7 @@ I build Django + Next.js systems end to end, and run the infrastructure they shi
 
 ---
 
-## 💼 Experience
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="30" /> Experience
 
 **Full Stack Systems Developer** · [YouCode Technologies](https://youcodetech.com/) · *Oct 2025 – Present* · promoted Junior → Mid-Level in May 2026
 
@@ -32,7 +32,7 @@ I build Django + Next.js systems end to end, and run the infrastructure they shi
 
 ---
 
-## 🔬 Client Work
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="Microscope" width="30" /> Client Work
 
 Apps I designed and built for student research teams. **The research and concept are theirs; the software is mine.** Award tags are the teams' science-fair results.
 
@@ -130,7 +130,7 @@ Also built for research teams:
 
 ---
 
-## 🧪 Personal & School Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" /> Personal & School Projects
 
 <table>
 <tr>
@@ -193,18 +193,61 @@ Also:
 
 ---
 
-## 🛠 Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and wrench" width="30" /> Tech Stack
 
-| Area | Stack |
-|---|---|
-| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8) |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Django REST](https://img.shields.io/badge/Django_REST-A30000?style=for-the-badge&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white) |
-| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
+<table>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind&amp;theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind" alt="TypeScript, React, Next.js, Vue.js, Tailwind CSS" height="44" />
+</picture>
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cnodejs%2Cphp%2Credis&amp;theme=light" />
+  <img src="https://skillicons.dev/icons?i=py,django,nodejs,php,redis" alt="Python, Django, Node.js, PHP, Redis" height="44" />
+</picture>
+</td>
+</tr>
+<tr>
+<td><b>DevOps &amp; Cloud</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cbitbucket%2Clinux%2Cvercel&amp;theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,bitbucket,linux,vercel" alt="Docker, GitHub Actions, Bitbucket Pipelines, Linux, Vercel" height="44" />
+</picture>
+</td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Csupabase%2Cfirebase&amp;theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase" alt="PostgreSQL, MySQL, Supabase, Firebase" height="44" />
+</picture>
+</td>
+</tr>
+<tr>
+<td><b>Also</b></td>
+<td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=threejs%2Copencv&amp;theme=light" />
+  <img src="https://skillicons.dev/icons?i=threejs,opencv" alt="Three.js, OpenCV" height="44" />
+</picture>
+</td>
+</tr>
+</table>
+
+<sub>Also work with: Django REST Framework · Celery · Apache Superset · Leaflet · Dexie.js · Neon Postgres</sub>
 
 ---
 
-## 📈 Activity
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart increasing" width="30" /> Activity
 
 <div align="center">
 
@@ -222,6 +265,8 @@ Also:
 
 <sub>Most of my work lives in private repos, so the graph shows more than my public repos do.</sub>
 
-**Hiring for full-stack or DevOps?** [Email me](mailto:johnkennethnickodomingo@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/john-kenneth-nicko-domingo-395864271).
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="24" /> **Hiring for full-stack or DevOps?** [Email me](mailto:johnkennethnickodomingo@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/john-kenneth-nicko-domingo-395864271).
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:36BCF7,50:1E3A8A,100:0B1120&amp;height=120&amp;section=footer" alt="Footer wave" width="100%" />
