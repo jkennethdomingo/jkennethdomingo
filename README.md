@@ -136,6 +136,32 @@ Also built for research teams:
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://parallelverse.vercel.app"><img src="assets/projects/parallel-universe.jpg" alt="Parallel Universe: pixel-art title screen with a zodiac wheel over ancient ruins" width="100%" /></a>
+
+### [Parallel Universe](https://parallelverse.vercel.app)
+
+🚧 Alpha
+
+GBA-style top-down action RPG for the web that installs as an app. One input system covers keyboard, touch and controllers, with rearrangeable touch controls, a three-member party and an in-game book of the story so far. It grew out of *Jikan wa Taiyō ni Koi o Shita*, my prototype that covered the first six arcs of the story.
+
+`Phaser 4` `TypeScript` `Vite`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pebbiii.vercel.app"><img src="assets/projects/pebbiii.jpg" alt="Pebbiii: Today screen with a cheering penguin mascot and an anniversary" width="100%" /></a>
+
+### [Pebbiii](https://pebbiii.vercel.app)
+
+Offline-first tracker for birthdays, monthsaries and anniversaries, with a penguin mascot. Countdowns, milestone labels ("Our 13th monthsary"), repeat rules built on a subset of iCalendar RRULE, in-app reminders, and `.ics` export. Installs as a PWA and keeps everything on-device.
+
+`Next.js` `Dexie.js` `Serwist` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://pawiii.vercel.app"><img src="assets/projects/pawiii.jpg" alt="Pawiii: home screen showing today's safe-to-spend amount" width="100%" /></a>
 
 ### [Pawiii](https://pawiii.vercel.app)
@@ -189,6 +215,8 @@ Per-hero MMR tracker for Mobile Legends. Forecasts how many games a goal takes f
 
 Also:
 
+- **Io** (formerly Tether): Windows desktop app that keeps a laptop's mobile hotspot alive and fixes it when it drops, with a phone remote over the LAN. Python backend in a Tauri tray app
+- **Obstacle-avoiding robot car**: Arduino sketch that sweeps an ultrasonic sensor on a servo and steers two DC motors through an H-bridge toward the side with more room
 - [**NextBase**](https://github.com/jkennethdomingo/NextBase): open-source Next.js 15 + Supabase + PWA starter kit
 
 ---
@@ -243,7 +271,7 @@ Also:
 </tr>
 </table>
 
-<sub>Also work with: Django REST Framework · Celery · Apache Superset · Leaflet · Dexie.js · Neon Postgres</sub>
+<sub>Also work with: Django REST Framework · Celery · Apache Superset · Leaflet · Dexie.js · Neon Postgres · Phaser · Tauri · Arduino</sub>
 
 ---
 
