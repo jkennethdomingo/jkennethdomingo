@@ -256,15 +256,22 @@ HR and procurement/logistics portal for PDEA MIMAROPA: a Vue 3 SPA on a CodeIgni
 </td>
 <td width="50%" valign="top">
 
-**Also**
+<img src="assets/projects/io.jpg" alt="Io: a glowing orb tethered between a phone and a laptop, with live readings and seven skill keys" width="100%" />
 
-- **Io** (formerly Tether): Windows desktop app that keeps a laptop's mobile hotspot alive and fixes it when it drops, with a phone remote over the LAN. Python backend in a Tauri tray app
-- **Obstacle-avoiding robot car**: Arduino sketch that sweeps an ultrasonic sensor on a servo and steers two DC motors through an H-bridge toward the side with more room
-- [**NextBase**](https://github.com/jkennethdomingo/NextBase): open-source Next.js 15 + Supabase + PWA starter kit
+### Io
+
+Windows tray app that keeps a laptop's mobile hotspot running. It checks every 5 seconds, repairs problems with the gentlest fix first, and turns your phone into a remote for the laptop. Cut its background memory roughly in half by reading network data straight from Windows instead of through PowerShell. The dashboard is a nod to Io, the Dota 2 hero who tethers to allies, with seven skills on keyboard keys and a Ready check before games.
+
+`Python` `Tauri` `Rust` `SQLite`
 
 </td>
 </tr>
 </table>
+
+Also:
+
+- **Obstacle-avoiding robot car**: Arduino sketch that sweeps an ultrasonic sensor on a servo and steers two DC motors through an H-bridge toward the side with more room
+- [**NextBase**](https://github.com/jkennethdomingo/NextBase): open-source Next.js 15 + Supabase + PWA starter kit
 
 ---
 
