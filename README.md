@@ -136,6 +136,19 @@ Also built for research teams:
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://folia-nine-plum.vercel.app"><img src="assets/projects/folia.jpg" alt="Folia: pixel-art boss fight where she says &quot;I knew you would roll away&quot;" width="100%" /></a>
+
+### [Folia, the Script Reader](https://folia-nine-plum.vercel.app)
+
+🧠 AI · 🚧 Alpha · boss prototype for Parallel Universe
+
+Boss fight against an opponent who learns how you play. A small neural network (11,632 parameters), written and trained in plain JavaScript with no libraries, predicts your next reaction and picks the attack that beats it. She never reads your key presses, only what your character visibly does. Simulated players she never trained with win 0.2% of fights, down from 44% before the neural network.
+
+`JavaScript` `Neural network` `Canvas` `Supabase`
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://parallelverse.vercel.app"><img src="assets/projects/parallel-universe.jpg" alt="Parallel Universe: pixel-art title screen with a zodiac wheel over ancient ruins" width="100%" /></a>
 
 ### [Parallel Universe](https://parallelverse.vercel.app)
@@ -147,6 +160,63 @@ GBA-style top-down action RPG for the web that installs as an app. One input sys
 `Phaser 4` `TypeScript` `Vite`
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pawiii.vercel.app"><img src="assets/projects/pawiii.jpg" alt="Pawiii: home screen showing today's safe-to-spend amount" width="100%" /></a>
+
+### [Pawiii](https://pawiii.vercel.app)
+
+Offline-first budget tracker, rebuilt from scratch after its first version. Installs as a PWA, keeps records on-device in IndexedDB, and syncs across devices through Supabase if you sign in. Home shows what's safe to spend today, after the bills due before your next payday.
+
+`Next.js` `Dexie.js` `Supabase` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+**What Pawiii handles**
+
+- **Pay**: makes a payslip each cutoff, using 2026 SSS, PhilHealth, Pag-IBIG and withholding tax rates
+- **Bills in other currencies**: follow the exchange rate on the day they're charged, plus the markup your bank adds
+- **Utang**: money you owe and money owed to you, with part payments
+- **Month-end count**: checks each account against what's really there and charts the money you can't account for
+- **Breakdown**: where your money went, by pay period or month, compared with the one before
+- **Connections**: read-only keys let other apps read the game-spending totals you choose, and only a hash of each key is stored
+
+**Under the hood**: a sync engine that keeps the device as the source of truth, row-level security on every synced table, and 700+ automated tests.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tipid-tips-iota.vercel.app"><img src="assets/projects/tipid-tips.jpg" alt="Tipid Tips: spend less to get the skin you want" width="100%" /></a>
+
+### [Tipid Tips](https://tipid-tips-iota.vercel.app)
+
+Tracks what your mobile games cost you (*tipid* is Filipino for thrift). For Mobile Legends, it finds the cheapest mix of first-recharge doubles, Weekly Diamond Passes and packs to reach a diamond target by its date, and works out the cost of luck-based draws from their odds. It can read your real spending from Pawiii through a read-only key.
+
+`Next.js` `TypeScript` `Supabase` `Tailwind CSS`
+
+<sub>Needs a free account. Not affiliated with Moonton.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://ml-mmr-tracker.vercel.app"><img src="assets/projects/margin.jpg" alt="Margin: hero MMR dashboard with win rate against break-even" width="100%" /></a>
+
+### [Margin](https://ml-mmr-tracker.vercel.app)
+
+Per-hero MMR tracker for Mobile Legends. Forecasts how many games a goal takes from 10,000 simulated runs of your own results, and fills in the match log by reading end-of-match screenshots in the browser.
+
+`Next.js` `Neon Postgres` `Tailwind CSS`
+
+<sub>Personal tool, so the live site is passcode-protected.</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://pebbiii.vercel.app"><img src="assets/projects/pebbiii.jpg" alt="Pebbiii: Today screen with a cheering penguin mascot and an anniversary" width="100%" /></a>
@@ -156,19 +226,6 @@ GBA-style top-down action RPG for the web that installs as an app. One input sys
 Offline-first tracker for birthdays, monthsaries and anniversaries, with a penguin mascot. Countdowns, milestone labels ("Our 13th monthsary"), repeat rules built on a subset of iCalendar RRULE, in-app reminders, and `.ics` export. Installs as a PWA and keeps everything on-device.
 
 `Next.js` `Dexie.js` `Serwist` `Tailwind CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://pawiii.vercel.app"><img src="assets/projects/pawiii.jpg" alt="Pawiii: home screen showing today's safe-to-spend amount" width="100%" /></a>
-
-### [Pawiii](https://pawiii.vercel.app)
-
-Offline-first budget tracker, rebuilt from scratch after its first version. Installs as a PWA, keeps records on-device in IndexedDB, and syncs across devices through Supabase if you sign in. It also works out payslips with SSS, PhilHealth, Pag-IBIG and withholding tax.
-
-`Next.js` `Dexie.js` `Supabase` `Tailwind CSS`
 
 </td>
 <td width="50%" valign="top">
@@ -199,25 +256,15 @@ HR and procurement/logistics portal for PDEA MIMAROPA: a Vue 3 SPA on a CodeIgni
 </td>
 <td width="50%" valign="top">
 
-<a href="https://ml-mmr-tracker.vercel.app"><img src="assets/projects/margin.jpg" alt="Margin: hero MMR dashboard with win rate against break-even" width="100%" /></a>
-
-### [Margin](https://ml-mmr-tracker.vercel.app)
-
-Per-hero MMR tracker for Mobile Legends. Forecasts how many games a goal takes from 10,000 simulated runs of your own results, and fills in the match log by reading end-of-match screenshots in the browser.
-
-`Next.js` `Neon Postgres` `Tailwind CSS`
-
-<sub>Personal tool, so the live site is passcode-protected.</sub>
-
-</td>
-</tr>
-</table>
-
-Also:
+**Also**
 
 - **Io** (formerly Tether): Windows desktop app that keeps a laptop's mobile hotspot alive and fixes it when it drops, with a phone remote over the LAN. Python backend in a Tauri tray app
 - **Obstacle-avoiding robot car**: Arduino sketch that sweeps an ultrasonic sensor on a servo and steers two DC motors through an H-bridge toward the side with more room
 - [**NextBase**](https://github.com/jkennethdomingo/NextBase): open-source Next.js 15 + Supabase + PWA starter kit
+
+</td>
+</tr>
+</table>
 
 ---
 
