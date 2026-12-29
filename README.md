@@ -184,7 +184,33 @@ Offline-first budget tracker, rebuilt from scratch after its first version. Inst
 - **Breakdown**: where your money went, by pay period or month, compared with the one before
 - **Connections**: read-only keys let other apps read the game-spending totals you choose, and only a hash of each key is stored
 
-**Under the hood**: a sync engine that keeps the device as the source of truth, row-level security on every synced table, and 700+ automated tests.
+**Under the hood**: a sync engine that keeps the device as the source of truth, row-level security on every synced table, and 800+ automated tests.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pdea-mimaropa.vercel.app/#/"><img src="assets/projects/connectrack.jpg" alt="ConnecTrack: PDEA MIMAROPA portal landing page" width="100%" /></a>
+
+### [ConnecTrack](https://pdea-mimaropa.vercel.app/#/)
+
+🎓 Capstone · team of 3
+
+HR and procurement/logistics portal for PDEA MIMAROPA: a Vue 3 SPA on a CodeIgniter 4 REST API, with role-based access and real-time Firebase notifications.
+
+`Vue 3` `CodeIgniter 4` `Firebase` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/projects/io.jpg" alt="Io: a glowing orb tethered between a phone and a laptop, with live readings and seven skill keys" width="100%" />
+
+### Io
+
+Windows tray app that keeps a laptop's mobile hotspot running. It checks every 5 seconds, repairs problems with the gentlest fix first, and turns your phone into a remote for the laptop. Cut its background memory roughly in half by reading network data straight from Windows instead of through PowerShell. The dashboard is a nod to Io, the Dota 2 hero who tethers to allies, with seven skills on keyboard keys and a Ready check before games.
+
+`Python` `Tauri` `Rust` `SQLite`
 
 </td>
 </tr>
@@ -237,32 +263,6 @@ Offline-first tracker for birthdays, monthsaries and anniversaries, with a pengu
 Kahoot-style classroom buzzer. Teachers run live sessions over Supabase Realtime and students join by code. Built to teach junior-high students web development.
 
 `Next.js` `Supabase Realtime` `Tailwind CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://pdea-mimaropa.vercel.app/#/"><img src="assets/projects/connectrack.jpg" alt="ConnecTrack: PDEA MIMAROPA portal landing page" width="100%" /></a>
-
-### [ConnecTrack](https://pdea-mimaropa.vercel.app/#/)
-
-🎓 Capstone · team of 3
-
-HR and procurement/logistics portal for PDEA MIMAROPA: a Vue 3 SPA on a CodeIgniter 4 REST API, with role-based access and real-time Firebase notifications.
-
-`Vue 3` `CodeIgniter 4` `Firebase` `Tailwind CSS`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/projects/io.jpg" alt="Io: a glowing orb tethered between a phone and a laptop, with live readings and seven skill keys" width="100%" />
-
-### Io
-
-Windows tray app that keeps a laptop's mobile hotspot running. It checks every 5 seconds, repairs problems with the gentlest fix first, and turns your phone into a remote for the laptop. Cut its background memory roughly in half by reading network data straight from Windows instead of through PowerShell. The dashboard is a nod to Io, the Dota 2 hero who tethers to allies, with seven skills on keyboard keys and a Ready check before games.
-
-`Python` `Tauri` `Rust` `SQLite`
 
 </td>
 </tr>
