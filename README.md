@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+school+systems+with+Django;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+%C2%B7+VPS+deploys;Backend+by+profession%2C+full-stack+by+passion" alt="Building school systems with Django · Docker, CI/CD, Linux, VPS deploys · Backend by profession, full-stack by passion" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+school+systems+with+Django;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+%C2%B7+VPS+deploys;Full+stack+developer+focused+on+the+backend" alt="Building school systems with Django · Docker, CI/CD, Linux, VPS deploys · Full stack developer focused on the backend" />
 
 24 · Philippines · Full Stack Systems Developer at YouCode · **Open to work**
 
