@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Shipping+systems+for+8%2C000%2B+users;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+%C2%B7+VPS+deploys;Backend+by+profession%2C+full-stack+by+passion" alt="Shipping systems for 8,000+ users · Docker, CI/CD, Linux, VPS deploys · Backend by profession, full-stack by passion" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+school+systems+with+Django;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+%C2%B7+VPS+deploys;Backend+by+profession%2C+full-stack+by+passion" alt="Building school systems with Django · Docker, CI/CD, Linux, VPS deploys · Backend by profession, full-stack by passion" />
 
 24 · Philippines · Full Stack Systems Developer at YouCode · **Open to work**
 
-I build Django + Next.js systems end to end, and run the infrastructure they ship on.
+I build Django + Next.js systems, and set up the pipelines and servers they ship on.
 
 <a href="https://nicko-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nicko--dev.vercel.app-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/john-kenneth-nicko-domingo-395864271"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1eiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
@@ -20,9 +20,10 @@ I build Django + Next.js systems end to end, and run the infrastructure they shi
 
 **Full Stack Systems Developer** · [YouCode Technologies](https://youcodetech.com/) · *Oct 2025 – Present* · promoted Junior → Mid-Level in May 2026
 
-- Lead a multi-tenant **School Management Information System** serving **8,000+ users**: architecture, Django/DRF backend, Next.js frontend, testing and deployment
-- Built **real-time gate attendance** over WebSockets, linking on-premise face-recognition cameras to cloud services with rate limiting and privacy safeguards
-- **Own DevOps and infrastructure**: Docker, CI/CD, image signing, automated security scanning, runtime monitoring, Linux administration, and on-prem/VPS deployments aligned with the Data Privacy Act (RA 10173)
+- Main backend developer of a multi-tenant **School Management Information System** in Django/DRF: mass messaging, DepEd SF1 import, SF2 and SF4 reports, and the move from the old system
+- Built the school system's side of **real-time gate attendance**, which turns face-recognition camera scans into attendance records and parent alerts over WebSockets
+- Set up **CI/CD** that tests, scans, and signs Docker images, and deployed the system to a **VPS**, with automatic deploys for frontend staging
+- Built most of the **admin console** and the public website in Next.js
 
 **Software Developer** · [Weaversoft](https://weaversoft.io) · *Feb 2025 – Sep 2025* · Intern → Junior
 
