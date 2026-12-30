@@ -24,6 +24,7 @@ I build Django + Next.js systems, and set up the pipelines and servers they ship
 - Built the school system's side of **real-time gate attendance**, which turns face-recognition camera scans into attendance records and parent alerts over WebSockets
 - Set up **CI/CD** that tests, scans, and signs Docker images, and deployed the system to a **VPS**, with automatic deploys for frontend staging
 - Built most of the **admin console** and the public website in Next.js
+- Built the **ChromeOS prototype** for Bantai, the company's mobile device management product, with Go and Next.js
 
 **Software Developer** · [Weaversoft](https://weaversoft.io) · *Feb 2025 – Sep 2025* · Intern → Junior
 
