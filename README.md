@@ -20,7 +20,7 @@ I build Django + Next.js systems, and set up the pipelines and servers they ship
 
 **Full Stack Systems Developer** · [YouCode Technologies](https://youcodetech.com/) · *Oct 2025 – Present* · promoted Junior → Mid-Level in May 2026
 
-- Main backend developer of a multi-tenant **School Management Information System** in Django/DRF: mass messaging, DepEd SF1 import, SF2 and SF4 reports, and the move from the old system
+- Main backend engineer of a multi-tenant **School Management Information System** in Django/DRF: designed its architecture and data model, and built its mass messaging, DepEd SF1 import, SF2 and SF4 reports, and the move from the old system
 - Built the school system's side of **real-time gate attendance**, which turns face-recognition camera scans into attendance records and parent alerts over WebSockets
 - Set up **CI/CD** that tests, scans, and signs Docker images, and deployed the system to a **VPS**, with automatic deploys for frontend staging
 - Built most of the **admin console** and the public website in Next.js
@@ -89,7 +89,7 @@ Typhoon risk assessment that estimates localized storm impact with a parametric 
 
 🏆 DSTF 2025 · Champion (Group)
 
-Checks whether a concrete building can withstand wind and earthquake loads under the NSCP 2015 code. Drop a pin to read the seismic zone, design wind speed and distance to the nearest active fault.
+Checks whether a concrete building can withstand wind and earthquake loads under the NSCP 2015 code. Drop a pin to read the seismic zone, design wind speed and distance to the nearest active fault. Rebuilt in 2026 from a 2025 student research project.
 
 `Next.js` `Three.js` `Tailwind CSS`
 
